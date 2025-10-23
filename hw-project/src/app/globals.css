@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+  --atm-bg: #9f80ac;
+  --atm-blue: #126cae;
+  --atm-screen: #5b9fc7;
+  --atm-beige: #d8d4c8;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.atm-pin-display {
+  background-color: #1e3a8a;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.375rem;
+  min-width: 200px;
+  text-align: center;
+  font-family: monospace;
+  font-size: 1.5rem;
+}
+
+.atm-balance-card {
+  background-color: #1e3a8a;
+  padding: 2.5rem 4rem;
+  border-radius: 0.5rem;
+}
+
+.atm-screen-wrapper {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  color: white;
+  position: relative;
+}
+
+.atm-physical-button {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  transition: opacity 0.2s;
+}
+
+.atm-physical-button:hover {
+  opacity: 0.8;
+}
+
+.atm-button-indicator {
+  width: 3rem;
+  height: 2rem;
+  background-color: #6b7280;
+  border-radius: 0.125rem;
+}
+
+.atm-button-connector {
+  width: 2rem;
+  height: 0.125rem;
+  background-color: #9ca3af;
+}
