@@ -14,7 +14,6 @@ yarn.lock
 .env
 .env.local
 .env.*.local
-.env*
 
 # Build output
 dist/
